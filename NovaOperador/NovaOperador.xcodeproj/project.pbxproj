@@ -1,0 +1,569 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		FB3C8DE02E9AC6850055762B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FB3C8DCA2E9AC6840055762B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FB3C8DD12E9AC6840055762B;
+			remoteInfo = NovaOperador;
+		};
+		FB3C8DEA2E9AC6850055762B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FB3C8DCA2E9AC6840055762B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FB3C8DD12E9AC6840055762B;
+			remoteInfo = NovaOperador;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		FB3C8DD22E9AC6840055762B /* NovaOperador.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NovaOperador.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FB3C8DDF2E9AC6850055762B /* NovaOperadorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NovaOperadorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FB3C8DE92E9AC6850055762B /* NovaOperadorUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NovaOperadorUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		FB3C8E102E9ACD4A0055762B /* Exceptions for "NovaOperador" folder in "NovaOperador" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				NovaOperadorTests/NovaOperadorTests.swift,
+				NovaOperadorUITests/NovaOperadorUITests.swift,
+				NovaOperadorUITests/NovaOperadorUITestsLaunchTests.swift,
+			);
+			target = FB3C8DD12E9AC6840055762B /* NovaOperador */;
+		};
+		FB3C8E112E9ACD4A0055762B /* Exceptions for "NovaOperador" folder in "NovaOperadorTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				NovaOperadorTests/NovaOperadorTests.swift,
+			);
+			target = FB3C8DDE2E9AC6850055762B /* NovaOperadorTests */;
+		};
+		FB3C8E122E9ACD4A0055762B /* Exceptions for "NovaOperador" folder in "NovaOperadorUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				NovaOperadorUITests/NovaOperadorUITests.swift,
+				NovaOperadorUITests/NovaOperadorUITestsLaunchTests.swift,
+			);
+			target = FB3C8DE82E9AC6850055762B /* NovaOperadorUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		FB3C8DD42E9AC6840055762B /* NovaOperador */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				FB3C8E102E9ACD4A0055762B /* Exceptions for "NovaOperador" folder in "NovaOperador" target */,
+				FB3C8E112E9ACD4A0055762B /* Exceptions for "NovaOperador" folder in "NovaOperadorTests" target */,
+				FB3C8E122E9ACD4A0055762B /* Exceptions for "NovaOperador" folder in "NovaOperadorUITests" target */,
+			);
+			path = NovaOperador;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FB3C8DCF2E9AC6840055762B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB3C8DDC2E9AC6850055762B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB3C8DE62E9AC6850055762B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FB3C8DC92E9AC6840055762B = {
+			isa = PBXGroup;
+			children = (
+				FB3C8DD42E9AC6840055762B /* NovaOperador */,
+				FB3C8DD32E9AC6840055762B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FB3C8DD32E9AC6840055762B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FB3C8DD22E9AC6840055762B /* NovaOperador.app */,
+				FB3C8DDF2E9AC6850055762B /* NovaOperadorTests.xctest */,
+				FB3C8DE92E9AC6850055762B /* NovaOperadorUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FB3C8DD12E9AC6840055762B /* NovaOperador */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FB3C8DF32E9AC6850055762B /* Build configuration list for PBXNativeTarget "NovaOperador" */;
+			buildPhases = (
+				FB3C8DCE2E9AC6840055762B /* Sources */,
+				FB3C8DCF2E9AC6840055762B /* Frameworks */,
+				FB3C8DD02E9AC6840055762B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				FB3C8DD42E9AC6840055762B /* NovaOperador */,
+			);
+			name = NovaOperador;
+			packageProductDependencies = (
+			);
+			productName = NovaOperador;
+			productReference = FB3C8DD22E9AC6840055762B /* NovaOperador.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FB3C8DDE2E9AC6850055762B /* NovaOperadorTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FB3C8DF62E9AC6850055762B /* Build configuration list for PBXNativeTarget "NovaOperadorTests" */;
+			buildPhases = (
+				FB3C8DDB2E9AC6850055762B /* Sources */,
+				FB3C8DDC2E9AC6850055762B /* Frameworks */,
+				FB3C8DDD2E9AC6850055762B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FB3C8DE12E9AC6850055762B /* PBXTargetDependency */,
+			);
+			name = NovaOperadorTests;
+			packageProductDependencies = (
+			);
+			productName = NovaOperadorTests;
+			productReference = FB3C8DDF2E9AC6850055762B /* NovaOperadorTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FB3C8DE82E9AC6850055762B /* NovaOperadorUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FB3C8DF92E9AC6850055762B /* Build configuration list for PBXNativeTarget "NovaOperadorUITests" */;
+			buildPhases = (
+				FB3C8DE52E9AC6850055762B /* Sources */,
+				FB3C8DE62E9AC6850055762B /* Frameworks */,
+				FB3C8DE72E9AC6850055762B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FB3C8DEB2E9AC6850055762B /* PBXTargetDependency */,
+			);
+			name = NovaOperadorUITests;
+			packageProductDependencies = (
+			);
+			productName = NovaOperadorUITests;
+			productReference = FB3C8DE92E9AC6850055762B /* NovaOperadorUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FB3C8DCA2E9AC6840055762B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					FB3C8DD12E9AC6840055762B = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					FB3C8DDE2E9AC6850055762B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = FB3C8DD12E9AC6840055762B;
+					};
+					FB3C8DE82E9AC6850055762B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = FB3C8DD12E9AC6840055762B;
+					};
+				};
+			};
+			buildConfigurationList = FB3C8DCD2E9AC6840055762B /* Build configuration list for PBXProject "NovaOperador" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FB3C8DC92E9AC6840055762B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FB3C8DD32E9AC6840055762B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FB3C8DD12E9AC6840055762B /* NovaOperador */,
+				FB3C8DDE2E9AC6850055762B /* NovaOperadorTests */,
+				FB3C8DE82E9AC6850055762B /* NovaOperadorUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FB3C8DD02E9AC6840055762B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB3C8DDD2E9AC6850055762B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB3C8DE72E9AC6850055762B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FB3C8DCE2E9AC6840055762B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB3C8DDB2E9AC6850055762B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB3C8DE52E9AC6850055762B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FB3C8DE12E9AC6850055762B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FB3C8DD12E9AC6840055762B /* NovaOperador */;
+			targetProxy = FB3C8DE02E9AC6850055762B /* PBXContainerItemProxy */;
+		};
+		FB3C8DEB2E9AC6850055762B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FB3C8DD12E9AC6840055762B /* NovaOperador */;
+			targetProxy = FB3C8DEA2E9AC6850055762B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FB3C8DF12E9AC6850055762B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FB3C8DF22E9AC6850055762B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FB3C8DF42E9AC6850055762B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.itesm.NovaOperador;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FB3C8DF52E9AC6850055762B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.itesm.NovaOperador;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FB3C8DF72E9AC6850055762B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.itesm.NovaOperadorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NovaOperador.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NovaOperador";
+			};
+			name = Debug;
+		};
+		FB3C8DF82E9AC6850055762B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.itesm.NovaOperadorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NovaOperador.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NovaOperador";
+			};
+			name = Release;
+		};
+		FB3C8DFA2E9AC6850055762B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.itesm.NovaOperadorUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NovaOperador;
+			};
+			name = Debug;
+		};
+		FB3C8DFB2E9AC6850055762B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.itesm.NovaOperadorUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NovaOperador;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FB3C8DCD2E9AC6840055762B /* Build configuration list for PBXProject "NovaOperador" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FB3C8DF12E9AC6850055762B /* Debug */,
+				FB3C8DF22E9AC6850055762B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FB3C8DF32E9AC6850055762B /* Build configuration list for PBXNativeTarget "NovaOperador" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FB3C8DF42E9AC6850055762B /* Debug */,
+				FB3C8DF52E9AC6850055762B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FB3C8DF62E9AC6850055762B /* Build configuration list for PBXNativeTarget "NovaOperadorTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FB3C8DF72E9AC6850055762B /* Debug */,
+				FB3C8DF82E9AC6850055762B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FB3C8DF92E9AC6850055762B /* Build configuration list for PBXNativeTarget "NovaOperadorUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FB3C8DFA2E9AC6850055762B /* Debug */,
+				FB3C8DFB2E9AC6850055762B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FB3C8DCA2E9AC6840055762B /* Project object */;
+}
