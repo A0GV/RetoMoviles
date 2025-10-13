@@ -22,10 +22,20 @@ struct ContentView: View {
     @State public var gray2 = Color (red: 153/255, green: 153/255, blue: 153/255)
     @State public var gray3 = Color (red: 138/255, green: 138/255, blue: 142/255)
     
+    // Login
+    func iniciarSesion() {
+        print("Inició sesión")
+    }
+    
     
     var body: some View {
         VStack (alignment: .center) {
             // LOGO DE NOVA
+            Image("novaLogo")
+                .resizable(resizingMode: .stretch)
+                .aspectRatio(contentMode: .fit)
+                .frame(height: 55.07204818725586)
+                .padding(.bottom, 32)
             
             // Títulos arriba de página
             Text("Iniciar sesión")
@@ -41,11 +51,29 @@ struct ContentView: View {
             
             // Login
             textCorreo()
+                .padding(.bottom, 10)
             
             // Contraseña
             TextContrasena()
             
+            // Sign in button
+            Button(action: iniciarSesion) {
+                Text("Iniciar sesión")
+            }
+            .font(
+                Font.custom("Open Sans", size: 17)
+                .weight(.semibold)
+            )
+            .frame(width: 266, alignment: .top) // Since text fields are 298. and need interior pardding 16, just did 298 - 32
+            .padding(16)
+            .background(marineBlue)
+            .tint(white)
+            .cornerRadius(10)
+            .padding(.vertical, 32) // Dist to other elems
+            //.frame(width: 113, alignment: .top)
+            
         }
+            
         .padding()
         .frame(maxWidth: .infinity, maxHeight: .infinity) // No colorea otherwise ver si se puede arreglar
         .background(backgroundColor.ignoresSafeArea())

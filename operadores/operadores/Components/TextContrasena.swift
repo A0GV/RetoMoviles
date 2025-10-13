@@ -17,7 +17,7 @@ struct TextContrasena: View {
         HStack {
             VStack (alignment: .leading) {
                 // Contains label and text field
-                Text("Correo")
+                Text("Contraseña")
                   .font(Font.custom("Open Sans", size: 13))
                   .foregroundColor(gray2)
                   .frame(width: 88, alignment: .topLeading)
