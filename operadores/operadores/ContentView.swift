@@ -27,7 +27,7 @@ struct ContentView: View {
     
     // Alets
     @State private var loginAlert: Bool = false // Alert to show errors and such
-    @State private var loginErrorDesc: String = "" // Have some sort of error, show it
+    @State private var loginErrorDesc: String = "No funcionó" // Have some sort of error, show it
     
     // Add valid/invalid people, maybe list of elements and checks if it exists? For now maybe hardcode to one person
     
@@ -35,13 +35,37 @@ struct ContentView: View {
     @State private var opEmail: String = ""
     @State private var opPassword: String = ""
     
+    // Hardcoded useer approved CHECK CRISTINA if can have hardcoded, and hiding password as typing
+    @State private var userEmail: String = "jaime_padilla@nova.com"
+    @State private var userPass: String = "abc321"
+    
     // Login button functionality
     func iniciarSesion() {
         print("Pulsó iniciar sesión")
         // Checar campos
-        // Check have an email and password
-        
-        // Missing email
+        if (opEmail == "" && opPassword == "") {
+            // No set email or password
+            loginErrorDesc = "Favor de ingresar su correo y contraseña"
+            loginAlert = true // Show the alert
+        } else if (opEmail == "") {
+            // Missing email
+            loginErrorDesc = "Favor de ingresar su correo"
+            loginAlert = true // Show the alert
+        } else if (opPassword == "") {
+            // Missing password
+            loginErrorDesc = "Favor de ingresar su contraseña"
+            loginAlert = true // Show the alert
+        } else {
+            // Valid components
+            // Check if credentials are valid
+            if (opEmail == userEmail && opPassword == userPass) {
+                print("Succesfull inicio de sesión")
+                loginAlert = false // Make sure it's false
+            } else {
+                loginErrorDesc = "Correo o contraseña incorrectos"
+                loginAlert = true // Shows error
+            }
+        }
         
         // Missing password
             
@@ -90,7 +114,7 @@ struct ContentView: View {
             }
             .font(
                 Font.custom("Open Sans", size: 17)
-                .weight(.semibold)
+                    .weight(.semibold)
             )
             .frame(width: 266, alignment: .top) // Since text fields are 298. and need interior pardding 16, just did 298 - 32
             .padding(16)
@@ -98,11 +122,19 @@ struct ContentView: View {
             .tint(white)
             .cornerRadius(10)
             .padding(.vertical, 32) // Dist to other elems
+            .padding(.bottom, 120) // Ver si mover para arriba o para abajo
             //.frame(width: 113, alignment: .top)
+            
+            // Alert, uses var to give the error and bool to see whether show error
+            .alert(loginErrorDesc, isPresented: $loginAlert) {
+                Button("Ok") {}
+            }
+            .tint(marineBlue)
             
             // TEMP
             //Text(opEmail) // temp disp
             //Text(opPassword) // temp disp
+            
             
         }
             
