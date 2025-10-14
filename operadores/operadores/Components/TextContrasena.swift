@@ -27,10 +27,20 @@ struct TextContrasena: View {
                 
                 // To have the Hstack w password y el icon del ojo
                 HStack {
+                    /*
                     //SecureField but can't have an editing
                     TextField("Introduce tu contraseña", text: $contrasena, onEditingChanged: { editing in
                         self.isEditing = editing
                         self.editedEmail = true})
+                    // Font stylings
+                    .font(Font.custom("Open Sans", size: 13))
+                    .foregroundColor(isEditing ? .black : gray2) // Keep correct colors
+                    .frame(width: 282)
+                    // More comfort typing
+                    .textInputAutocapitalization(.never)
+                    .disableAutocorrection(true)
+                     */
+                    SecureField("Introduce tu contraseña", text: $contrasena)
                     // Font stylings
                     .font(Font.custom("Open Sans", size: 13))
                     .foregroundColor(isEditing ? .black : gray2) // Keep correct colors
