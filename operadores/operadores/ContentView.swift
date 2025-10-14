@@ -22,9 +22,37 @@ struct ContentView: View {
     @State public var gray2 = Color (red: 153/255, green: 153/255, blue: 153/255)
     @State public var gray3 = Color (red: 138/255, green: 138/255, blue: 142/255)
     
-    // Login
+    // Vars, change to binding later on
+    
+    
+    // Alets
+    @State private var loginAlert: Bool = false // Alert to show errors and such
+    @State private var loginErrorDesc: String = "" // Have some sort of error, show it
+    
+    // Add valid/invalid people, maybe list of elements and checks if it exists? For now maybe hardcode to one person
+    
+    // Caputrar credeciales
+    @State private var opEmail: String = ""
+    @State private var opPassword: String = ""
+    
+    // Login button functionality
     func iniciarSesion() {
-        print("Inició sesión")
+        print("Pulsó iniciar sesión")
+        // Checar campos
+        // Check have an email and password
+        
+        // Missing email
+        
+        // Missing password
+            
+            // Valid components
+                // Check if credentials are valid
+                    // Valid, redirect to home
+                // Credentials invalid
+                    // Error alert
+        
+            // Valid, redirect
+        
     }
     
     
@@ -50,11 +78,11 @@ struct ContentView: View {
                 .padding(.bottom, 32)
             
             // Login
-            textCorreo()
+            textCorreo(email: $opEmail)
                 .padding(.bottom, 10)
             
             // Contraseña
-            TextContrasena()
+            TextContrasena(contrasena: $opPassword)
             
             // Sign in button
             Button(action: iniciarSesion) {
@@ -71,6 +99,10 @@ struct ContentView: View {
             .cornerRadius(10)
             .padding(.vertical, 32) // Dist to other elems
             //.frame(width: 113, alignment: .top)
+            
+            // TEMP
+            //Text(opEmail) // temp disp
+            //Text(opPassword) // temp disp
             
         }
             

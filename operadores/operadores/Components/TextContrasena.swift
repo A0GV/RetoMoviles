@@ -8,10 +8,13 @@
 import SwiftUI
 
 struct TextContrasena: View {
+    @State public var gray3 = Color (red: 138/255, green: 138/255, blue: 142/255)
     @State public var gray2 = Color (red: 153/255, green: 153/255, blue: 153/255)
     @State public var gray1 = Color (red: 153/255, green: 153/255, blue: 153/255)
     
-    @State public var contrasena:String = ""
+    @Binding public var contrasena:String // Linked to frontend
+    @State private var isEditing: Bool = false // Change text color
+    @State private var editedEmail: Bool = false // See if i can get text to stay black
     
     var body: some View {
         HStack {
@@ -19,16 +22,23 @@ struct TextContrasena: View {
                 // Contains label and text field
                 Text("Contraseña")
                   .font(Font.custom("Open Sans", size: 13))
-                  .foregroundColor(gray2)
+                  .foregroundColor(gray3)
                   .frame(width: 88, alignment: .topLeading)
                 
                 // To have the Hstack w password y el icon del ojo
                 HStack {
-                    TextField("Introduce tu contraseña", text: $contrasena)
-                    {}
-                        .font(Font.custom("Open Sans", size: 13))
-                        .foregroundColor(gray1)
-                        .frame(width: 282)
+                    TextField("Introduce tu contraseña", text: $contrasena, onEditingChanged: { editing in
+                        self.isEditing = editing
+                        self.editedEmail = true})
+                    // Font stylings
+                    .font(Font.custom("Open Sans", size: 13))
+                    .foregroundColor(isEditing ? .black : gray2) // Keep correct colors
+                    .frame(width: 282)
+                    // More comfort typing
+                    .textInputAutocapitalization(.never)
+                    .disableAutocorrection(true)
+                    
+                    
                     
                     // Icono de ojo
                     /*
@@ -53,5 +63,5 @@ struct TextContrasena: View {
 }
 
 #Preview {
-    TextContrasena()
+    TextContrasena(contrasena: .constant("weewoo!"))
 }
